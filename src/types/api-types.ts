@@ -1,3 +1,5 @@
+import { StreamEventType } from './ws-stream.js';
+
 export interface MarketDataParams {
   symbol: string;
   type: 'spot' | 'futures';
@@ -13,7 +15,7 @@ export interface KlineParams {
 export interface StreamParams {
   symbol: string;
   type: 'spot' | 'futures';
-  streams: string[];
+  streams: StreamEventType[];
 }
 
 export interface FuturesDataParams {
